@@ -1,0 +1,11 @@
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
